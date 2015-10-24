@@ -13,3 +13,10 @@ Trong những năn gần đây ở Việt Nam xuất hiện rất nhiều công 
 
 Không chỉ riêng về lĩnh vực trên bên mình còn đang làm seo cho lĩnh vực may mặc trong đó các sản phẩm như áo khoác, áo gió, lễ phục tốt nghiệp hay đầm bầu cũng có mức cạnh tranh khá.
 
+Đảm bảo diệt mối tận gốc cho khách hang.
+Xử lý ruồi muỗi kiến gián bằng các loại hóa chất tốt nhất thị trường và đảm bảo an toàn  cho người sử dụng
+Không sử dụng thuốc có nguồn gốc Trung Quốc làm gây hại đến môi trường và sức khỏe cộng đồng.
+Chế độ bảo hành chu đáo nhất, miễn phí hoàn toàn trong thời gian bảo hành.
+Hỗ trợ khách hàng 24/7 với đội ngũ nhân viên chăm sóc khách hàng nhiệt tình, niềm nở và thân thiện.
+Tư vấn – Báo giá – Khảo sát hoàn toàn miễn phí.
+Giá cả cạnh tranh nhất thị trường, tối ưu chi phí cho khách hàng.
