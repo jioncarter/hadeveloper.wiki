@@ -1,7 +1,7 @@
 Mối và mọt là loài côn trùng chuyên ăn gỗ và cả các sản phẩm từ gỗ. Riêng về mối thì chúng sống theo đàn cho nên mỗi khi ta phát hiện được nhà đang bị mối ăn thì chúng đã tàn phá và làm hư hại rất nhiều đồ đạc và cả những vật dụng trong nhà. Nói về mọt thì tuy chúng sống riêng lẻ không tập chung nhưng nếu để chúng phá hoại trong thời gian dài thì cũng mang đến nhiều phiền toái và hư hại cho đồ đạc.
 
 Làm cách nào để điều trị dứt điểm mối mọt là câu hỏi dược đặt ra của hầu hết các chủ nhà đang có gỗ hoạc các đồ nội thất khác bị mối hay mọt sâm hại. Có khá nhiều cách để diệt mối như sử dụng hộp nhử và thuốc lan truyền để diệt tận gốc tổ mối hoạc phun thuốc làm mối chết trực tiếp. Còn đối với mọt có thể sử dụng biện pháp sông hơi khử trùng để tiêu diệt mọt hiệu quả. Ngoài ra còn có nhiều cách từ xa xưa dân gian truyền lại.
-http://dietmoi.xyz/wp-content/uploads/2015/10/thuoc-diet-moi-mot-cis-lin-2.5ec-new-768x1024.jpg
+![Thuốc diệt mối mọt Cislin 2.5EC](http://dietmoi.xyz/wp-content/uploads/2015/10/thuoc-diet-moi-mot-cis-lin-2.5ec-new-768x1024.jpg)
 Sử dụng Cislin 2.5EC để diệt mối mọt là một biện pháp hiệu quả. Cislin 2.5EC được sản xuất với công nghệ từ nước Đức. Với công nghệ mới và hoạt chất có độ tồn lưu lâu dài cislin diệt mối mọt với chỉ một lượng thuốc khá nhỏ. Để sử dụng hiệu quả loại thuốc <a href="http://dietmoi.xyz" target="_blank" rel="dofollow" title="Diệt Mối XYZ">diệt mối</a> này chúng ta có thế làm theo các phương pháp sau.
 
 - Ngâm vật dụng đang bị mối mọt tấn công vào dung dịch Cislin 2.5 EC đã pha với nước hoạc dầu hỏa.
