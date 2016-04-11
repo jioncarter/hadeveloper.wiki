@@ -61,4 +61,26 @@ Biện pháp xử lý: Như đã quy định trong 5.1.2.
 
 CHÚ THÍCH: Các phần việc trên có thể tham khảo thêm ở Phụ lục D.
 
+7. Thuốc phòng chống mối
+
+7.1. Thuốc phòng chống mối hiện nay có 2 dạng: Dạng lỏng và dạng bột.
+
+7.2. Chỉ được sử dụng các loại thuốc trong danh mục được cơ quan Nhà nước có thẩm quyền cho phép sử dụng.
+
+7.3. Việc sử dụng thuốc phải theo chỉ dẫn của nhà sản xuất.
+
+8. An toàn lao động và vệ sinh môi trường
+
+8.1. Trong khi làm việc, người sử dụng thuốc phòng chống mối phải trang bị bảo hộ lao động (quần áo, kính, mũ, găng tay, khẩu trang, ủng, mặt nạ …); để tránh hít phải thuốc; tránh để thuốc tiếp xúc với da, mồm, mắt và mũi; không hút thuốc, ăn, uống.
+Trường hợp thuốc dính vào người cần: thay ngay trang bị bảo hộ và rửa sạch ngay vùng bị dính thuốc bằng nhiều nước.
+Sau khi sử dụng thuốc phải rửa chân thay hay tắm rửa và rửa sạch trang bị bảo hộ lao động.
+
+8.2. Khi xử lý thuốc phải ngắt mạch điện ở nơi có đường dây điện trần, hoặc dây điện bị hỏng lớp bảo vệ.
+Khi xử lý thuốc có dung môi dầu: phải tắt ngay nguồn lửa, nguồn điện ở nơi có lửa, có động cơ điện để hở, có tia lửa hàn, tia lửa điện sau đó mới được thao tác xử lý thuốc.
+
+8.3. Kho lưu chứa thuốc phòng chống mối phải đảm bảo các yêu cầu sau:
+- có giấy xác nhận của cơ quan có chức năng về môi trường, y tế;
+- có các phương tiện chữa cháy, phòng độc và cấp cứu.
+
+
 Hỗ trợ đăng tải bởi [diet moi gia re](http://dietmoi.xyz/dich-vu/diet-moi-tan-goc-gia-re-6.html)
