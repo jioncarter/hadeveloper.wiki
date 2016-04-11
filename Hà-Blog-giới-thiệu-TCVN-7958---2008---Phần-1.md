@@ -17,7 +17,7 @@ Protection of buidings – Prevention and protection from termites for buildings
 Tiêu chuẩn này quy định các yêu cầu, phương pháp phòng chống mối áp dụng cho các công trình xây dựng mới, có sử dụng vật liệu chứa xenlulô làm kết cấu hoặc có chứa đựng, lưu trữ các vật liệu, tài liệu có thành phần cấu tạo chứa xenlulô. Tiêu chuẩn này không áp dụng cho công trình đê đập và cây trồng.
 Đối tượng cần xử lý chủ yếu là các loại mối phá hoại công trình xây dựng như: mối đất (Odontotermes hainanesis), mối nhà (Coptotermes formosanus Shir …), mối gỗ khô (Cryptotermes domesticus Hav), mọt cánh cứng (Coleoptera)…..
 
-2. Thuật ngữ và định nghĩa
+ 2. Thuật ngữ và định nghĩa
 
 Trong tiêu chuẩn này sử dụng các thuật ngữ và định nghĩa sau:
 
@@ -37,7 +37,7 @@ Sử dụng một số vật liệu xây dựng theo quy định của tiêu chu
 
 Phương pháp chỉ sử dụng thuốc phòng chống mối bảo vệ công trình xây dựng.
 
-3. Phân loại yêu cầu phòng chống mối bảo vệ công trình 
+ 3. Phân loại yêu cầu phòng chống mối bảo vệ công trình 
 
 Để có các giải pháp phòng chống mối phù hợp với yêu cầu sử dụng, chất lượng xây dựng và điều kiện kinh tế cho phép, yêu cầu phòng chống mối cho công trình được chia thành 4 loại sau đây:
 
